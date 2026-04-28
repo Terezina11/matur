@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<title>Burza desek</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Přihláška na burzu</h1>
+
+<form action="https://formsubmit.co/tvuj@email.cz" method="POST">
+
+<input type="text" name="jmeno" placeholder="Jméno a příjmení" required>
+
+<input type="tel" name="telefon" pattern="[0-9]{9}" placeholder="Telefon" required>
+
+<input type="tel" name="telefon2" pattern="[0-9]{9}" placeholder="Telefon znovu" required>
+
+<input type="number" name="pocet" placeholder="Počet desek" required>
+
+<button type="submit">Odeslat</button>
+
+</form>
+
+<script src="js/script.js"></script>
+</body>
+</html>
