@@ -194,3 +194,17 @@ form {
   flex-direction: column;
   gap: 10px;
 }
+
+.lang-switch {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+
+a[href="de.html"],
+a[href="index.html"],
+a[href="pl.html"] {
+  color: #f5eff1;
+}
